@@ -367,8 +367,7 @@ resource "aws_codepipeline_webhook" "default" {
 }
 
 module "github_webhook" {
-  source  = "cloudposse/repository-webhooks/github"
-  version = "0.12.1"
+  source = "./modules/github_webhook"
 
   enabled              = local.webhook_enabled
   github_organization  = var.repo_owner
